@@ -1,0 +1,24 @@
+{
+  "model": "qwen3.6",
+  "messages": [
+    {"role": "system", "content": "You are a helpful assistant. Use the provided tools to help the user."},
+    {"role": "user", "content": "Run dir /b to list files in current directory"}
+  ],
+  "max_tokens": 200,
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "bash",
+        "description": "Execute a shell command",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "command": {"type": "string", "description": "Command to execute"}
+          },
+          "required": ["command"]
+        }
+      }
+    }
+  ]
+}

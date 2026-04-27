@@ -1,0 +1,1 @@
+{"job_id":"test-bash","prompt":"Run dir /b to list files in current directory. Return the output directly.","model":"local-27b","max_iterations":3,"timeout_seconds":60}

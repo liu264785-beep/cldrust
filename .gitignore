@@ -1,0 +1,46 @@
+# Rust
+/target/
+**/target/
+Cargo.lock
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test
+/test-project/
+*.json.bak
+
+# Config (keep template)
+settings.json
+!settings.json.template
+.env
+!.env.example
+
+# Legacy TypeScript source (not needed in Rust version)
+claude-code-rev-main/
+
+# Large external dirs (10GB+)
+llama-cpp/
+claude-code-complete/
+claude-code-main*/
+
+# Node dependencies (GUI Tauri)
+gui-tauri/node_modules/
+
+# Build output
+dist/
+build/
